@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Línea del Tiempo de Científicos Mexicanos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      text-align: center;
+      margin: 20px;
+    }
+    .timeline {
+      display: flex;
+      overflow-x: auto;
+      gap: 20px;
+      padding: 20px;
+      scroll-snap-type: x mandatory;
+    }
+    .block {
+      flex: 0 0 auto;
+      background: #fff;
+      border: 3px solid #333;
+      border-radius: 15px;
+      padding: 15px;
+      width: 220px;
+      position: relative;
+      scroll-snap-align: center;
+      box-shadow: 3px 3px 8px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    .block::before {
+      content: "";
+      position: absolute;
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 50px;
+      height: 15px;
+      background: #333;
+      border-radius: 10px 10px 0 0;
+    }
+    .year {
+      font-size: 18px;
+      font-weight: bold;
+      color: #0077cc;
+      margin-bottom: 8px;
+    }
+    .desc {
+      font-size: 13px;
+      color: #444;
+      margin-top: 5px;
+    }
+    img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Línea del Tiempo de Científicos Mexicanos</h1>
+  <div class="timeline">
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Andres_Manuel_del_Rio.jpg" alt="Andrés Manuel del Río">
+      <div class="year">1801</div>
+      <div class="desc">Andrés Manuel del Río: Descubrió el Vanadio.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Luis_Erro.jpg" alt="Luis Enrique Erro">
+      <div class="year">1908</div>
+      <div class="desc">Luis Enrique Erro: Fundador del Observatorio de Tonantzintla.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Guillermo_Haro.jpg" alt="Guillermo Haro">
+      <div class="year">1940s</div>
+      <div class="desc">Guillermo Haro: Descubrió estrellas fulgurantes y nebulosas planetarias.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Manuel_Sandoval_Vallarta.jpg" alt="Manuel Sandoval Vallarta">
+      <div class="year">1930s</div>
+      <div class="desc">Manuel Sandoval Vallarta: Investigó los rayos cósmicos.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Nabor_Carrillo.jpg" alt="Nabor Carrillo">
+      <div class="year">1950s</div>
+      <div class="desc">Nabor Carrillo: Estudios sobre mecánica de suelos en el Valle de México.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Luis_Miramon.jpg" alt="Luis Miramontes">
+      <div class="year">1951</div>
+      <div class="desc">Luis E. Miramontes: Síntesis de la primera píldora anticonceptiva.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Mariano_Barcena.jpg" alt="Mariano Bárcena">
+      <div class="year">1880s</div>
+      <div class="desc">Mariano Bárcena: Ingeniero y geólogo, director del Observatorio Astronómico Nacional.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Jos%C3%A9_Adolfo_de_la_Huerta.jpg" alt="José Adem">
+      <div class="year">1950s</div>
+      <div class="desc">José Adem: Matemático, conocido por la “relación de Adem” en topología algebraica.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Alfonso_Caso.jpg" alt="Alfonso Caso">
+      <div class="year">1930s</div>
+      <div class="desc">Alfonso Caso: Arqueólogo, descubrió la Tumba 7 de Monte Albán.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Julieta_Fierro.jpg" alt="Julieta Fierro">
+      <div class="year">1970s</div>
+      <div class="desc">Julieta Fierro: Divulgadora de la astronomía y física.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Rodolfo_Neri_Vela.jpg" alt="Rodolfo Neri Vela">
+      <div class="year">1985</div>
+      <div class="desc">Rodolfo Neri Vela: Primer astronauta mexicano en el espacio.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Mario_J._Molina_2016.jpg" alt="Mario Molina">
+      <div class="year">1995</div>
+      <div class="desc">Mario Molina: Nobel de Química por descubrimientos sobre la capa de ozono.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Alejandro_Franco_Mexico.jpg" alt="Alejandro Frank">
+      <div class="year">2000s</div>
+      <div class="desc">Alejandro Frank: Físico, fundador del Centro de Ciencias de la Complejidad.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Eugenio_Lozano.jpg" alt="Eugenio Méndez Docurro">
+      <div class="year">1960s</div>
+      <div class="desc">Eugenio Méndez Docurro: Ingeniero y físico, impulsor de la educación tecnológica en México.</div>
+    </div>
+
+    <div class="block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Lina_Barrera.jpg" alt="Lina González Barrera">
+      <div class="year">Actualidad</div>
+      <div class="desc">Lina González Barrera: Investigadora en biotecnología y biomedicina.</div>
+    </div>
+
+  </div>
+</body>
+</html>
